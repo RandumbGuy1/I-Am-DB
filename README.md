@@ -30,7 +30,7 @@ python3 automations/create_rt_credits.py
 1. `initial-schema.sql`
 
 ## Import csv into this schema in MySQL Workbench
-Some rows should stay text despite the wizard saying otherwise because of blank rows. Please encode the datasets in CP1250!
+Some rows should stay text despite the wizard saying otherwise because of blank rows. Please encode the datasets in CP1250.
 
 | File | Expected Rows | Non-text columns |
 |---|---|---|

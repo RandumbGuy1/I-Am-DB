@@ -68,7 +68,7 @@ CREATE TABLE credits (
     CONSTRAINT fk_credits_celebrity FOREIGN KEY (celebrityId) REFERENCES Celebrity(id)
 );
 
--- Admin Account Setup -------------
+-- Admin Account Setup --------------
 CREATE USER 'Mohammed'@'localhost'
 IDENTIFIED BY 'TestAdmin123123';
 CREATE USER 'Jonathan'@'localhost'

@@ -67,3 +67,11 @@ CREATE TABLE credits (
     CONSTRAINT fk_credits_movie FOREIGN KEY (movieId) REFERENCES Movie(id),
     CONSTRAINT fk_credits_celebrity FOREIGN KEY (celebrityId) REFERENCES Celebrity(id)
 );
+
+-- Admin Account Setup -------------
+CREATE USER 'Mohammed'@'localhost'
+IDENTIFIED BY 'TestAdmin123123';
+CREATE USER 'Jonathan'@'localhost'
+IDENTIFIED BY 'SecondTestAdmin456456';
+CREATE USER 'Guy'@'localhost'
+IDENTIFIED BY 'RandomGuy';

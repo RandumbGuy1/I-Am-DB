@@ -7,7 +7,7 @@ https://www.python.org/downloads/
 
 2. Install pandas
 ```py
-    python -m pip install pandas
+    python3 -m pip install pandas
 ```
 
 3. Put the raw datasets in `raw_datasets/` (CSVs are not committed):
@@ -18,10 +18,10 @@ https://www.python.org/downloads/
 ## Clean the datasets
 From the project root:
 ```
-python automations/clean_celebrities.py
-python automations/clean_rotten_tomatoes.py
-python automations/clean_imdb.py
-python automations/create_rt_credits.py
+python3 automations/clean_celebrities.py
+python3 automations/clean_rotten_tomatoes.py
+python3 automations/clean_imdb.py
+python3 automations/create_rt_credits.py
 ```
 
 **Don't open and save the final CSVs in the editor as it can corrupt special characters**
@@ -30,7 +30,7 @@ python automations/create_rt_credits.py
 1. `initial-schema.sql`
 
 ## Import csv into this schema in MySQL Workbench
-Some rows should stay text despite the wizard saying otherwise because of blank rows
+Some rows should stay text despite the wizard saying otherwise because of blank rows. Please encode the datasets in CP1250!
 
 | File | Expected Rows | Non-text columns |
 |---|---|---|

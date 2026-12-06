@@ -43,7 +43,6 @@ CREATE TABLE Movie(
 	genre VARCHAR(150),
     overview VARCHAR(2500),
     gross DECIMAL(15, 2),
-    studioID INT,
 	IMDBId INT UNIQUE,
     tmId INT UNIQUE,
     CONSTRAINT fk_movie_imdb FOREIGN KEY (IMDbId) REFERENCES IMDb_Metrics(id),

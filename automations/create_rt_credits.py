@@ -24,16 +24,19 @@ def export_credits(input_csv: str, output_csv: str, directors_col: str, writers_
     df = pd.read_csv(input_csv, dtype=str)
     df.insert(0, "tm_id", range(1, len(df) + 1))
     
-    # Create 2 temporary dfs with only the tmid, and a name column
+    # Create 2 temporary dfs with only the tmid, a name, and a "is_director" col
     directors = df[["tm_id", directors_col]].rename(columns={directors_col: "name"})
     directors.insert(2, "is_director", 1)
     writers = df[["tm_id", writers_col]].rename(columns={writers_col: "name"})
     writers.insert(2, "is_director", 0)
+
+    # Similar to UNION, stacking the temporary directors and writers table
     credits = pd.concat([directors, writers])
 
-    # convert all names col into lists of names
+    # Some name entries are comma seperated names, convert all names col into lists of names
     credits["name"] = credits["name"].apply(split_names)
-    # Drop duplicates only by tm_id and name so a writer and director isnt dupped
+    # Explode on names so each name gets its own row
+    # Drop duplicates by both tm_id and name, so you can have the same name in multiple movies, but not the same name in the same movie
     credits = credits.explode("name").dropna().drop_duplicates(subset=["tm_id", "name"])
 
     # Strip all stray quotes

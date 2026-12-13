@@ -2,7 +2,7 @@ SELECT full_name, celebrity_rank
 FROM Celebrity
 ORDER BY celebrity_rank;
 
-SELECT m.title, m.releaseYear
+SELECT m.title, m.releaseYear, i.rating
 FROM Movie AS m
 INNER JOIN IMDb_Metrics AS i
 ON i.id = m.id

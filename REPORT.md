@@ -223,9 +223,9 @@ TODO: Jonathan, Add Screenshots
 | Python | 3.14 | Cleaning scripts |
 | pandas | 3.1.1 | Modifying CSVs as dataframes |
 | Python standard library | `ast`, `json`, `re`, `unicodedata`, `pathlib` | Parsing list text, studio matching, accent removal, paths |
-| Java | [TODO: Mohammed fill here] | Frontend application |
-| Java Swing | [TODO: Mohammed fill here] | Frontend application library |
-| Git and GitHub | | Version control |
+| Java | 27.0.1.1 | Frontend application |
+| Java DBL | 26.10 | Frontend application library |
+| Git and GitHub | 2.56.1 | Version control |
 | Kaggle | N/A | Datasets source |
 | Visual Studio Code | N/A | IDE |
 
